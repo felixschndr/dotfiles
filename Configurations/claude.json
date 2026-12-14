@@ -91,6 +91,7 @@
       "Bash(gh pr list:*)",
       "Bash(gh pr status:*)",
       "Bash(gh pr view:*)",
+      "Bash(gh release list:*)",
       "Bash(gh release view:*)",
       "Bash(gh repo clone:*)",
       "Bash(gh repo fork:*)",
