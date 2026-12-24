@@ -2,6 +2,7 @@
 
 [[ "${OSTYPE}" != darwin* ]] && return
 
+alias df="df -h"
 alias ls="ls -lh --color=always -D'%H:%M %d.%m.%Y'"
 unalias nano
 
